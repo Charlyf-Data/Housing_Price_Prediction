@@ -42,5 +42,3 @@ Ce dépôt contient le Jupyter Notebook pour le projet de prédiction des prix d
 5. **Ouvrir le projet :**
    Dans l'interface de Jupyter qui s'ouvre dans votre navigateur, cliquez sur `housing_price_prediction_project.ipynb` pour l'ouvrir et exécuter les cellules.
 
-## Informations sur la configuration Git / SSH
-*Note : Aucune clé SSH (`id_rsa.pub` ou `id_ed25519.pub`) n'a été trouvée dans votre répertoire `.ssh` par défaut. Si vous souhaitez lier ce dépôt local à un dépôt distant (GitHub/GitLab), vous devrez configurer une clé SSH (en tapant `ssh-keygen`) puis ajouter l'URL de votre dépôt distant avec la commande `git remote add origin <url_ssh_du_repo>`.*
